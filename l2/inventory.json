@@ -1,0 +1,132 @@
+{
+  "cli": {
+    "source": "cli",
+    "host": "LAPTOP-T0VL9ISS",
+    "project": "lab1",
+    "collected_at": "2026-11-26 20:07:40",
+    "containers": [
+      {
+        "service": "app",
+        "id": "5d13c41685753a7ac10288f711f02dda4a0994b15961b25914234bbf23226e6f",
+        "image": "lab1-app:1.0",
+        "state": "running",
+        "started_at": "2026-11-26T16:19:25.218825059Z",
+        "networks": {
+          "lab1-backend": "172.28.2.4",
+          "lab1-frontend": "172.28.1.3"
+        },
+        "ports": []
+      },
+      {
+        "service": "app",
+        "id": "cd274bcb82e0cdd82f779c9d6702eeaf9a998878008c2fdb53ab17c39a890b84",
+        "image": "lab1-app:1.0",
+        "state": "running",
+        "started_at": "2026-11-26T16:19:24.643112239Z",
+        "networks": {
+          "lab1-backend": "172.28.2.3",
+          "lab1-frontend": "172.28.1.2"
+        },
+        "ports": []
+      },
+      {
+        "service": "db",
+        "id": "2d666159fa9910edd2c5b6d7f65917788ac3a7e18ea607e322dbb664a9ac2239",
+        "image": "redis:7-alpine",
+        "state": "running",
+        "started_at": "2026-11-26T16:19:21.066790904Z",
+        "networks": {
+          "lab1-backend": "172.28.2.2"
+        },
+        "ports": []
+      },
+      {
+        "service": "proxy",
+        "id": "7a141409194cb082b7978dcd704758acd4c576e45d412ca1bbe5c2aaaf85c914",
+        "image": "nginx:1.27-alpine",
+        "state": "running",
+        "started_at": "2026-11-26T16:19:30.746836464Z",
+        "networks": {
+          "lab1-frontend": "172.28.1.4"
+        },
+        "ports": [
+          {
+            "container_port": "80/tcp",
+            "host_ip": "0.0.0.0",
+            "host_port": "8080"
+          },
+          {
+            "container_port": "80/tcp",
+            "host_ip": "::",
+            "host_port": "8080"
+          }
+        ]
+      }
+    ]
+  },
+  "api": {
+    "source": "api",
+    "host": "LAPTOP-T0VL9ISS",
+    "project": "lab1",
+    "collected_at": "2026-11-26 20:07:40",
+    "containers": [
+      {
+        "service": "app",
+        "id": "5d13c41685753a7ac10288f711f02dda4a0994b15961b25914234bbf23226e6f",
+        "image": "lab1-app:1.0",
+        "state": "running",
+        "started_at": "2026-11-26T16:19:25.218825059Z",
+        "networks": {
+          "lab1-backend": "172.28.2.4",
+          "lab1-frontend": "172.28.1.3"
+        },
+        "ports": []
+      },
+      {
+        "service": "app",
+        "id": "cd274bcb82e0cdd82f779c9d6702eeaf9a998878008c2fdb53ab17c39a890b84",
+        "image": "lab1-app:1.0",
+        "state": "running",
+        "started_at": "2026-11-26T16:19:24.643112239Z",
+        "networks": {
+          "lab1-backend": "172.28.2.3",
+          "lab1-frontend": "172.28.1.2"
+        },
+        "ports": []
+      },
+      {
+        "service": "db",
+        "id": "2d666159fa9910edd2c5b6d7f65917788ac3a7e18ea607e322dbb664a9ac2239",
+        "image": "redis:7-alpine",
+        "state": "running",
+        "started_at": "2026-11-26T16:19:21.066790904Z",
+        "networks": {
+          "lab1-backend": "172.28.2.2"
+        },
+        "ports": []
+      },
+      {
+        "service": "proxy",
+        "id": "7a141409194cb082b7978dcd704758acd4c576e45d412ca1bbe5c2aaaf85c914",
+        "image": "nginx:1.27-alpine",
+        "state": "running",
+        "started_at": "2026-11-26T16:19:30.746836464Z",
+        "networks": {
+          "lab1-frontend": "172.28.1.4"
+        },
+        "ports": [
+          {
+            "container_port": "80/tcp",
+            "host_ip": "0.0.0.0",
+            "host_port": "8080"
+          },
+          {
+            "container_port": "80/tcp",
+            "host_ip": "::",
+            "host_port": "8080"
+          }
+        ]
+      }
+    ]
+  }
+}
