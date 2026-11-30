@@ -1,0 +1,101 @@
+name: lab3
+
+services:
+  zabbix-db:
+    image: postgres:16.15-alpine
+    container_name: zabbix-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: zabbix
+      POSTGRES_PASSWORD: ${ZBX_DB_PASSWORD}
+      POSTGRES_DB: zabbix
+    volumes:
+      - zabbix-db-data:/var/lib/postgresql/data
+    networks: [mon-net]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U zabbix -d zabbix"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  zabbix-server:
+    image: zabbix/zabbix-server-pgsql:alpine-7.0.32
+    container_name: zabbix-server
+    restart: unless-stopped
+    environment:
+      DB_SERVER_HOST: zabbix-db
+      POSTGRES_USER: zabbix
+      POSTGRES_PASSWORD: ${ZBX_DB_PASSWORD}
+      POSTGRES_DB: zabbix
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # доступ до порту 8080 застосунку ЛР1 на хості
+    depends_on:
+      zabbix-db:
+        condition: service_healthy
+    networks: [mon-net]
+
+  zabbix-web:
+    image: zabbix/zabbix-web-nginx-pgsql:alpine-7.0.32
+    container_name: zabbix-web
+    restart: unless-stopped
+    environment:
+      ZBX_SERVER_HOST: zabbix-server
+      DB_SERVER_HOST: zabbix-db
+      POSTGRES_USER: zabbix
+      POSTGRES_PASSWORD: ${ZBX_DB_PASSWORD}
+      POSTGRES_DB: zabbix
+      ZBX_SERVER_NAME: LR3
+      PHP_TZ: Europe/Kyiv
+    ports:
+      - "8081:8080"                            # єдиний опублікований порт Zabbix
+    depends_on:
+      zabbix-db:
+        condition: service_healthy
+    networks: [mon-net]
+
+  zabbix-agent:
+    image: zabbix/zabbix-agent2:alpine-7.0.32
+    container_name: zabbix-agent
+    restart: unless-stopped
+    environment:
+      ZBX_HOSTNAME: docker-host
+      ZBX_SERVER_HOST: 172.29.0.0/24           # опитування дозволено лише з мережі моніторингу
+      ZBX_ACTIVE_ALLOW: "false"
+    group_add:
+      - "${DOCKER_GID}"                        # група docker хоста, щоб читати docker.sock
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro   # Docker Engine лише для читання
+    networks: [mon-net]
+
+  net-device:
+    build: ./snmp
+    image: lab3-net-device:1.0
+    container_name: net-device
+    restart: unless-stopped
+    networks: [mon-net]
+
+  grafana:
+    image: grafana/grafana:12.4.15
+    container_name: grafana
+    restart: unless-stopped
+    environment:
+      GF_INSTALL_PLUGINS: alexanderzobnin-zabbix-app
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD}
+      GRAFANA_ZBX_PASSWORD: ${GRAFANA_ZBX_PASSWORD}
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+    depends_on: [zabbix-web]
+    networks: [mon-net]
+
+networks:
+  mon-net:
+    ipam:
+      config:
+        - subnet: 172.29.0.0/24
+
+volumes:
+  zabbix-db-data:
+  grafana-data:
