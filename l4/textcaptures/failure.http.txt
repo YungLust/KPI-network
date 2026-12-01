@@ -1,0 +1,14 @@
+HTTP/1.1 502 Bad Gateway
+Server: nginx/1.27.5
+Date: Tue, 01 Dec 2026 15:43:38 GMT
+Content-Type: text/html
+Content-Length: 157
+Connection: keep-alive
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.27.5</center>
+</body>
+</html>
