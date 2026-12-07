@@ -1,0 +1,90 @@
+{
+  "pcap": "lr5_v41.pcap",
+  "packets": 130575,
+  "first_utc": "2026-11-03 09:00:00.007Z",
+  "last_utc": "2026-11-03 09:09:54.488Z",
+  "recon": {
+    "detected": true,
+    "source": "10.81.223.149",
+    "arp_targets": 253,
+    "first_packet": 1644,
+    "last_packet": 1943,
+    "start_utc": "2026-11-03 09:02:00.695Z",
+    "end_utc": "2026-11-03 09:02:02.241Z",
+    "duration_s": 1.546,
+    "responders": [
+      "10.81.223.1",
+      "10.81.223.2",
+      "10.81.223.20",
+      "10.81.223.33",
+      "10.81.223.48",
+      "10.81.223.51",
+      "10.81.223.65",
+      "10.81.223.70",
+      "10.81.223.75",
+      "10.81.223.86",
+      "10.81.223.88"
+    ],
+    "icmp_echo_from_source": 0,
+    "type": "ARP sweep only"
+  },
+  "port_scan": {
+    "detected": true,
+    "source": "10.81.223.149",
+    "target": "10.81.223.20",
+    "type": "повне з'єднання (connect scan)",
+    "ports_probed": 1029,
+    "open_ports": [
+      22,
+      80,
+      443
+    ],
+    "closed_ports": 1026,
+    "syn_window": "64240",
+    "ack_after_synack": 3,
+    "first_packet": 2239,
+    "last_packet": 4311,
+    "start_utc": "2026-11-03 09:02:24.586Z",
+    "end_utc": "2026-11-03 09:02:26.935Z",
+    "duration_s": 2.349
+  },
+  "dos": {
+    "detected": true,
+    "type": "UDP flood",
+    "target": "10.81.223.20",
+    "units": 120235,
+    "first_packet": 7121,
+    "last_packet": 128142,
+    "start_utc": "2026-11-03 09:05:58.181Z",
+    "end_utc": "2026-11-03 09:06:57.103Z",
+    "duration_s": 58.921,
+    "peak_per_s": 2146,
+    "peak_interval_utc": "2026-11-03 09:06:53.007Z",
+    "avg_per_s": 2040.6,
+    "unique_sources": 120232,
+    "unique_sources_ratio": 1.0,
+    "sources_private_or_reserved": 0,
+    "spoofed_assessment": "ймовірно підроблені: майже кожен пакет від нового IP"
+  },
+  "impact": {
+    "before": {
+      "n": 500,
+      "mean_ms": 11.2,
+      "median_ms": 10.9,
+      "max_ms": 20.0
+    },
+    "during": {
+      "n": 76,
+      "mean_ms": 30.1,
+      "median_ms": 29.7,
+      "max_ms": 75.1
+    },
+    "after": {
+      "n": 257,
+      "mean_ms": 10.7,
+      "median_ms": 10.6,
+      "max_ms": 20.0
+    },
+    "retransmissions": 0
+  }
+}

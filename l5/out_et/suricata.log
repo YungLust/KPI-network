@@ -1,0 +1,57 @@
+[4515 - Suricata-Main] 2026-12-02 18:59:14 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in USER mode
+[4515 - Suricata-Main] 2026-12-02 18:59:14 Info: cpu: CPUs/cores online: 16
+[4515 - Suricata-Main] 2026-12-02 18:59:14 Info: suricata: Setting engine mode to IDS mode by default
+[4515 - Suricata-Main] 2026-12-02 18:59:14 Info: exception-policy: master exception-policy set to: auto
+[4515 - Suricata-Main] 2026-12-02 18:59:14 Info: logopenfile: fast output device (regular) initialized: fast.log
+[4515 - Suricata-Main] 2026-12-02 18:59:14 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[4515 - Suricata-Main] 2026-12-02 18:59:14 Info: logopenfile: stats output device (regular) initialized: stats.log
+[4515 - Suricata-Main] 2026-12-02 18:59:33 Info: detect: 1 rule files processed. 53573 rules successfully loaded, 0 rules failed, 0
+[4515 - Suricata-Main] 2026-12-02 18:59:34 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[4515 - Suricata-Main] 2026-12-02 18:59:34 Info: detect: 53578 signatures processed. 1276 are IP-only rules, 4546 are inspecting packet payload, 47523 inspect application layer, 108 are decoder event only
+[4515 - Suricata-Main] 2026-12-02 19:00:03 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[4515 - Suricata-Main] 2026-12-02 19:00:03 Warning: unix-manager: Unix socket: UNIX socket bind(/var/run/suricata-command.socket) error: Address already in use
+[4515 - Suricata-Main] 2026-12-02 19:00:03 Warning: unix-manager: Unable to create unix command socket
+[4842 - W#01] 2026-12-02 19:00:03 Info: pcap: Starting file run for lr5_v41.pcap
+[4515 - Suricata-Main] 2026-12-02 19:00:03 Notice: threads: Threads created -> W: 1 FM: 1 FR: 1   Engine started.
+[4515 - Suricata-Main] 2026-12-02 19:00:03 Notice: suricata: Signal Received.  Stopping engine.
+[4515 - Suricata-Main] 2026-12-02 19:00:03 Info: suricata: time elapsed 0.055s
+[4842 - W#01] 2026-12-02 19:00:03 Notice: pcap: read 0 files, 65 packets, 3770 bytes
+[4515 - Suricata-Main] 2026-12-02 19:00:03 Info: counters: Alerts: 0
+[4944 - Suricata-Main] 2026-12-02 19:06:30 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in USER mode
+[4944 - Suricata-Main] 2026-12-02 19:06:30 Info: cpu: CPUs/cores online: 16
+[4944 - Suricata-Main] 2026-12-02 19:06:30 Info: suricata: Setting engine mode to IDS mode by default
+[4944 - Suricata-Main] 2026-12-02 19:06:30 Info: exception-policy: master exception-policy set to: auto
+[4944 - Suricata-Main] 2026-12-02 19:06:30 Info: logopenfile: fast output device (regular) initialized: fast.log
+[4944 - Suricata-Main] 2026-12-02 19:06:30 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[4944 - Suricata-Main] 2026-12-02 19:06:30 Info: logopenfile: stats output device (regular) initialized: stats.log
+[4944 - Suricata-Main] 2026-12-02 19:06:47 Info: detect: 1 rule files processed. 53573 rules successfully loaded, 0 rules failed, 0
+[4944 - Suricata-Main] 2026-12-02 19:06:48 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[4944 - Suricata-Main] 2026-12-02 19:06:48 Info: detect: 53578 signatures processed. 1276 are IP-only rules, 4546 are inspecting packet payload, 47523 inspect application layer, 108 are decoder event only
+[4944 - Suricata-Main] 2026-12-02 19:07:17 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[4945 - W#01] 2026-12-02 19:07:17 Info: pcap: Starting file run for lr5_v41.pcap
+[4944 - Suricata-Main] 2026-12-02 19:07:17 Notice: threads: Threads created -> W: 1 FM: 1 FR: 1   Engine started.
+[4945 - W#01] 2026-12-02 19:07:17 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[4945 - W#01] 2026-12-02 19:07:19 Info: pcap: pcap file lr5_v41.pcap end of file reached (pcap err code 0)
+[4944 - Suricata-Main] 2026-12-02 19:07:19 Notice: suricata: Signal Received.  Stopping engine.
+[4944 - Suricata-Main] 2026-12-02 19:07:19 Info: suricata: time elapsed 2.087s
+[4945 - W#01] 2026-12-02 19:07:20 Notice: pcap: read 1 file, 130575 packets, 18662182 bytes
+[4944 - Suricata-Main] 2026-12-02 19:07:20 Info: counters: Alerts: 435
+[5039 - Suricata-Main] 2026-12-02 19:10:06 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in USER mode
+[5039 - Suricata-Main] 2026-12-02 19:10:06 Info: cpu: CPUs/cores online: 16
+[5039 - Suricata-Main] 2026-12-02 19:10:06 Info: suricata: Setting engine mode to IDS mode by default
+[5039 - Suricata-Main] 2026-12-02 19:10:06 Info: exception-policy: master exception-policy set to: auto
+[5039 - Suricata-Main] 2026-12-02 19:10:06 Info: logopenfile: fast output device (regular) initialized: fast.log
+[5039 - Suricata-Main] 2026-12-02 19:10:06 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[5039 - Suricata-Main] 2026-12-02 19:10:06 Info: logopenfile: stats output device (regular) initialized: stats.log
+[5039 - Suricata-Main] 2026-12-02 19:10:23 Info: detect: 1 rule files processed. 53573 rules successfully loaded, 0 rules failed, 0
+[5039 - Suricata-Main] 2026-12-02 19:10:23 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[5039 - Suricata-Main] 2026-12-02 19:10:24 Info: detect: 53578 signatures processed. 1276 are IP-only rules, 4546 are inspecting packet payload, 47523 inspect application layer, 108 are decoder event only
+[5039 - Suricata-Main] 2026-12-02 19:10:53 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[5042 - W#01] 2026-12-02 19:10:53 Info: pcap: Starting file run for lr5_v41.pcap
+[5039 - Suricata-Main] 2026-12-02 19:10:53 Notice: threads: Threads created -> W: 1 FM: 1 FR: 1   Engine started.
+[5042 - W#01] 2026-12-02 19:10:54 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[5042 - W#01] 2026-12-02 19:10:55 Info: pcap: pcap file lr5_v41.pcap end of file reached (pcap err code 0)
+[5039 - Suricata-Main] 2026-12-02 19:10:55 Notice: suricata: Signal Received.  Stopping engine.
+[5039 - Suricata-Main] 2026-12-02 19:10:55 Info: suricata: time elapsed 1.966s
+[5042 - W#01] 2026-12-02 19:10:56 Notice: pcap: read 1 file, 130575 packets, 18662182 bytes
+[5039 - Suricata-Main] 2026-12-02 19:10:56 Info: counters: Alerts: 435

@@ -1,0 +1,21 @@
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Notice: suricata: This is Suricata version 7.0.3 RELEASE running in USER mode
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Info: cpu: CPUs/cores online: 16
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Info: suricata: Setting engine mode to IDS mode by default
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Info: exception-policy: master exception-policy set to: auto
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Info: logopenfile: fast output device (regular) initialized: fast.log
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Info: logopenfile: stats output device (regular) initialized: stats.log
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Info: detect: 1 rule files processed. 3 rules successfully loaded, 0 rules failed, 0
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Info: detect: 3 signatures processed. 1 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Info: unix-manager: unix socket '/var/run/suricata-command.socket'
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Warning: unix-manager: Unix socket: UNIX socket bind(/var/run/suricata-command.socket) error: Address already in use
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Warning: unix-manager: Unable to create unix command socket
+[5935 - W#01] 2026-12-02 20:16:44 Info: pcap: Starting file run for lr5_v41.pcap
+[5934 - Suricata-Main] 2026-12-02 20:16:44 Notice: threads: Threads created -> W: 1 FM: 1 FR: 1   Engine started.
+[5935 - W#01] 2026-12-02 20:16:44 Info: checksum: No packets with invalid checksum, assuming checksum offloading is NOT used
+[5935 - W#01] 2026-12-02 20:16:45 Info: pcap: pcap file lr5_v41.pcap end of file reached (pcap err code 0)
+[5934 - Suricata-Main] 2026-12-02 20:16:45 Notice: suricata: Signal Received.  Stopping engine.
+[5934 - Suricata-Main] 2026-12-02 20:16:45 Info: suricata: time elapsed 0.925s
+[5935 - W#01] 2026-12-02 20:16:46 Notice: pcap: read 1 file, 130575 packets, 18662182 bytes
+[5934 - Suricata-Main] 2026-12-02 20:16:46 Info: counters: Alerts: 62

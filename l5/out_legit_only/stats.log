@@ -1,0 +1,46 @@
+------------------------------------------------------------------------------------
+Date: 12/2/2026 -- 20:09:16 (uptime: 0d, 00h 00m 01s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+decoder.pkts                                  | Total                     | 7737
+decoder.bytes                                 | Total                     | 704422
+decoder.ipv4                                  | Total                     | 7737
+decoder.ethernet                              | Total                     | 7737
+decoder.tcp                                   | Total                     | 7497
+tcp.syn                                       | Total                     | 833
+tcp.synack                                    | Total                     | 833
+decoder.udp                                   | Total                     | 240
+decoder.avg_pkt_size                          | Total                     | 91
+decoder.max_pkt_size                          | Total                     | 222
+flow.total                                    | Total                     | 953
+flow.tcp                                      | Total                     | 833
+flow.udp                                      | Total                     | 120
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 10
+flow.wrk.flows_evicted                        | Total                     | 9
+tcp.sessions                                  | Total                     | 833
+tcp.ssn_from_cache                            | Total                     | 9
+tcp.ssn_from_pool                             | Total                     | 824
+tcp.segment_from_cache                        | Total                     | 1663
+tcp.segment_from_pool                         | Total                     | 3
+detect.alerts_suppressed                      | Total                     | 989
+app_layer.flow.http                           | Total                     | 833
+app_layer.tx.http                             | Total                     | 833
+app_layer.flow.ntp                            | Total                     | 50
+app_layer.tx.ntp                              | Total                     | 50
+app_layer.flow.dns_udp                        | Total                     | 70
+app_layer.tx.dns_udp                          | Total                     | 140
+flow.end.state.established                    | Total                     | 120
+flow.end.state.closed                         | Total                     | 833
+flow.end.tcp_state.closed                     | Total                     | 833
+flow.mgr.rows_per_sec                         | Total                     | 6553
+flow.spare                                    | Total                     | 9900
+memcap_pressure                               | Total                     | 5
+memcap_pressure_max                           | Total                     | 5
+flow.recycler.recycled                        | Total                     | 944
+flow.recycler.queue_avg                       | Total                     | 3
+flow.recycler.queue_max                       | Total                     | 794
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 114688
+flow.memuse                                   | Total                     | 7154304
