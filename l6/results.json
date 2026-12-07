@@ -1,0 +1,724 @@
+{
+ "project": "lab1",
+ "url": "http://127.0.0.1:8080/",
+ "ifaces": {
+  "lo": "клієнт -> порт проксі на хості",
+  "br-8102efda4291": "мережа lab1-backend",
+  "br-1c4320cb3904": "мережа lab1-frontend"
+ },
+ "pcap": "/home/artur/SIMT/l6/captures/lab6.pcapng",
+ "started": 1796313922.7935457,
+ "baseline": {
+  "probes": [
+   {
+    "marker": "baseline-1",
+    "url": "http://127.0.0.1:8080/?lab6=baseline-1",
+    "t": 1796313922.7937493,
+    "status": 200,
+    "visits": 5951,
+    "error": null,
+    "dur": 0.01,
+    "frames": {
+     "client_req": 58,
+     "client_resp": 61,
+     "client_code": "200 OK",
+     "edge_req": 49,
+     "edge_resp": 69,
+     "edge_code": "200 OK",
+     "app_req": 55,
+     "app_resp": 63,
+     "app_code": "200 OK",
+     "db_req": 42
+    }
+   },
+   {
+    "marker": "baseline-2",
+    "url": "http://127.0.0.1:8080/?lab6=baseline-2",
+    "t": 1796313925.3332927,
+    "status": 200,
+    "visits": 5953,
+    "error": null,
+    "dur": 0.012,
+    "frames": {
+     "client_req": 129,
+     "client_resp": 131,
+     "client_code": "200 OK",
+     "edge_req": 107,
+     "edge_resp": 119,
+     "edge_code": "200 OK",
+     "app_req": 112,
+     "app_resp": 116,
+     "app_code": "200 OK",
+     "db_req": 101
+    }
+   },
+   {
+    "marker": "baseline-3",
+    "url": "http://127.0.0.1:8080/?lab6=baseline-3",
+    "t": 1796313930.3479915,
+    "status": 200,
+    "visits": 5954,
+    "error": null,
+    "dur": 0.011,
+    "frames": {
+     "client_req": 176,
+     "client_resp": 178,
+     "client_code": "200 OK",
+     "edge_req": 151,
+     "edge_resp": 166,
+     "edge_code": "200 OK",
+     "app_req": 158,
+     "app_resp": 163,
+     "app_code": "200 OK",
+     "db_req": 156
+    }
+   }
+  ],
+  "t0": 1796313922.793737,
+  "sdk": {
+   "proxy": [
+    {
+     "name": "proxy",
+     "status": "running",
+     "exit_code": 0,
+     "health": null
+    }
+   ],
+   "app": [
+    {
+     "name": "lab1-app-1",
+     "status": "running",
+     "exit_code": 0,
+     "health": "healthy"
+    },
+    {
+     "name": "lab1-app-2",
+     "status": "running",
+     "exit_code": 0,
+     "health": "healthy"
+    }
+   ],
+   "db": [
+    {
+     "name": "db",
+     "status": "running",
+     "exit_code": 0,
+     "health": "healthy"
+    }
+   ]
+  },
+  "end_at": 1796313950.6042354
+ },
+ "scenarios": [
+  {
+   "service": "proxy",
+   "title": "Збій проксі",
+   "down": [
+    {
+     "marker": "proxy-down-1",
+     "url": "http://127.0.0.1:8080/?lab6=proxy-down-1",
+     "t": 1796313955.1837444,
+     "status": null,
+     "visits": null,
+     "error": "Connection refused",
+     "dur": 0.001,
+     "sdk": [
+      {
+       "name": "proxy",
+       "status": "exited",
+       "exit_code": 0,
+       "health": null
+      }
+     ],
+     "frames": {
+      "client_syn": 396,
+      "client_rst": 397,
+      "db_ping": 388
+     }
+    },
+    {
+     "marker": "proxy-down-2",
+     "url": "http://127.0.0.1:8080/?lab6=proxy-down-2",
+     "t": 1796313965.3165705,
+     "status": null,
+     "visits": null,
+     "error": "Connection refused",
+     "dur": 0.002,
+     "sdk": [
+      {
+       "name": "proxy",
+       "status": "exited",
+       "exit_code": 0,
+       "health": null
+      }
+     ],
+     "frames": {
+      "client_syn": 424,
+      "client_rst": 425
+     }
+    },
+    {
+     "marker": "proxy-down-3",
+     "url": "http://127.0.0.1:8080/?lab6=proxy-down-3",
+     "t": 1796313975.4014277,
+     "status": null,
+     "visits": null,
+     "error": "Connection refused",
+     "dur": 0.001,
+     "sdk": [
+      {
+       "name": "proxy",
+       "status": "exited",
+       "exit_code": 0,
+       "health": null
+      }
+     ],
+     "frames": {
+      "client_syn": 446,
+      "client_rst": 447,
+      "db_ping": 440
+     }
+    },
+    {
+     "marker": "proxy-down-4",
+     "url": "http://127.0.0.1:8080/?lab6=proxy-down-4",
+     "t": 1796313983.0068297,
+     "status": null,
+     "visits": null,
+     "error": "Connection refused",
+     "dur": 0.002,
+     "sdk": [
+      {
+       "name": "proxy",
+       "status": "exited",
+       "exit_code": 0,
+       "health": null
+      }
+     ],
+     "frames": {
+      "client_syn": 484,
+      "client_rst": 485
+     }
+    },
+    {
+     "marker": "proxy-down-5",
+     "url": "http://127.0.0.1:8080/?lab6=proxy-down-5",
+     "t": 1796313993.0930686,
+     "status": null,
+     "visits": null,
+     "error": "Connection refused",
+     "dur": 0.001,
+     "sdk": [
+      {
+       "name": "proxy",
+       "status": "exited",
+       "exit_code": 0,
+       "health": null
+      }
+     ],
+     "frames": {
+      "client_syn": 500,
+      "client_rst": 501,
+      "db_ping": 494
+     }
+    },
+    {
+     "marker": "proxy-down-6",
+     "url": "http://127.0.0.1:8080/?lab6=proxy-down-6",
+     "t": 1796314003.1733649,
+     "status": null,
+     "visits": null,
+     "error": "Connection refused",
+     "dur": 0.001,
+     "sdk": [
+      {
+       "name": "proxy",
+       "status": "exited",
+       "exit_code": 0,
+       "health": null
+      }
+     ],
+     "frames": {
+      "client_syn": 524,
+      "client_rst": 525,
+      "db_ping": 518
+     }
+    }
+   ],
+   "up": [
+    {
+     "marker": "proxy-up-1",
+     "url": "http://127.0.0.1:8080/?lab6=proxy-up-1",
+     "t": 1796314003.7996478,
+     "status": null,
+     "visits": null,
+     "error": "ConnectionError",
+     "dur": 0.008,
+     "frames": {
+      "client_req": 531,
+      "db_ping": 518
+     }
+    },
+    {
+     "marker": "proxy-up-2",
+     "url": "http://127.0.0.1:8080/?lab6=proxy-up-2",
+     "t": 1796314006.8108466,
+     "status": 200,
+     "visits": 5960,
+     "error": null,
+     "dur": 0.012,
+     "frames": {
+      "client_req": 543,
+      "client_resp": 545,
+      "client_code": "200 OK",
+      "edge_req": 554,
+      "edge_resp": 568,
+      "edge_code": "200 OK",
+      "app_req": 561,
+      "app_resp": 565,
+      "app_code": "200 OK",
+      "db_req": 553
+     }
+    },
+    {
+     "marker": "proxy-up-3",
+     "url": "http://127.0.0.1:8080/?lab6=proxy-up-3",
+     "t": 1796314009.8291664,
+     "status": 200,
+     "visits": 5961,
+     "error": null,
+     "dur": 0.01,
+     "confirmed": true,
+     "frames": {
+      "client_req": 589,
+      "client_resp": 591,
+      "client_code": "200 OK",
+      "edge_req": 584,
+      "edge_resp": 609,
+      "edge_code": "200 OK",
+      "app_req": 599,
+      "app_resp": 606,
+      "app_code": "200 OK",
+      "db_req": 601
+     }
+    }
+   ],
+   "stop_cmd_at": 1796313953.6288867,
+   "stopped_at": 1796313954.5802581,
+   "start_cmd_at": 1796314003.1747265,
+   "started_at": 1796314003.7995129,
+   "recovered": true,
+   "recovered_at": 1796314009.8391664,
+   "sdk_up": [
+    {
+     "name": "proxy",
+     "status": "running",
+     "exit_code": 0,
+     "health": null
+    }
+   ],
+   "end_at": 1796314032.4442942,
+   "manual_frames": {}
+  },
+  {
+   "service": "app",
+   "title": "Збій застосунку",
+   "down": [
+    {
+     "marker": "app-down-1",
+     "url": "http://127.0.0.1:8080/?lab6=app-down-1",
+     "t": 1796314047.0774574,
+     "status": 502,
+     "visits": null,
+     "error": null,
+     "dur": 0.047,
+     "sdk": [
+      {
+       "name": "lab1-app-1",
+       "status": "exited",
+       "exit_code": 137,
+       "health": "unhealthy"
+      },
+      {
+       "name": "lab1-app-2",
+       "status": "exited",
+       "exit_code": 137,
+       "health": "unhealthy"
+      }
+     ],
+     "frames": {
+      "client_req": 933,
+      "client_resp": 939,
+      "client_code": "502 Bad Gateway",
+      "edge_req": 947,
+      "edge_resp": 949,
+      "edge_code": "502 Bad Gateway"
+     }
+    }
+   ],
+   "up": [
+    {
+     "marker": "app-up-1",
+     "url": "http://127.0.0.1:8080/?lab6=app-up-1",
+     "t": 1796314520.4648736,
+     "status": 502,
+     "visits": null,
+     "error": null,
+     "dur": 0.006,
+     "frames": {
+      "client_req": 2431,
+      "client_resp": 2433,
+      "client_code": "502 Bad Gateway",
+      "edge_req": 2417,
+      "edge_resp": 2423,
+      "edge_code": "502 Bad Gateway"
+     }
+    },
+    {
+     "marker": "app-up-2",
+     "url": "http://127.0.0.1:8080/?lab6=app-up-2",
+     "t": 1796314520.9947612,
+     "status": 200,
+     "visits": 5969,
+     "error": null,
+     "dur": 0.02,
+     "frames": {
+      "client_req": 2453,
+      "client_resp": 2455,
+      "client_code": "200 OK",
+      "edge_req": 2465,
+      "edge_resp": 2494,
+      "edge_code": "200 OK",
+      "app_req": 2487,
+      "app_resp": 2491,
+      "app_code": "200 OK",
+      "db_req": 2480
+     }
+    },
+    {
+     "marker": "app-up-3",
+     "url": "http://127.0.0.1:8080/?lab6=app-up-3",
+     "t": 1796314524.028652,
+     "status": 200,
+     "visits": 5971,
+     "error": null,
+     "dur": 0.009,
+     "confirmed": true,
+     "frames": {
+      "client_req": 2548,
+      "client_resp": 2550,
+      "client_code": "200 OK",
+      "edge_req": 2561,
+      "edge_resp": 2573,
+      "edge_code": "200 OK",
+      "app_req": 2566,
+      "app_resp": 2570,
+      "app_code": "200 OK",
+      "db_req": 2542
+     }
+    }
+   ],
+   "stop_cmd_at": 1796314035.471724,
+   "stopped_at": 1796314043.9923499,
+   "manual_down_at": 1796314519.7086673,
+   "start_cmd_at": 1796314519.709131,
+   "started_at": 1796314520.464703,
+   "recovered": true,
+   "recovered_at": 1796314524.037652,
+   "sdk_up": [
+    {
+     "name": "lab1-app-1",
+     "status": "running",
+     "exit_code": 0,
+     "health": "healthy"
+    },
+    {
+     "name": "lab1-app-2",
+     "status": "running",
+     "exit_code": 0,
+     "health": "healthy"
+    }
+   ],
+   "manual_up_at": 1796314710.7860231,
+   "end_at": 1796314733.3137178,
+   "manual_frames": {
+    "manual-down": {
+     "client_req": 1175,
+     "client_resp": 1181,
+     "client_code": "502 Bad Gateway",
+     "edge_req": 1170,
+     "edge_resp": 1186,
+     "edge_code": "502 Bad Gateway"
+    },
+    "manual-up": {
+     "client_req": 3194,
+     "client_resp": 3196,
+     "client_code": "200 OK",
+     "edge_req": 3172,
+     "edge_resp": 3184,
+     "edge_code": "200 OK",
+     "app_req": 3177,
+     "app_resp": 3181,
+     "app_code": "200 OK",
+     "db_req": 3166
+    }
+   }
+  },
+  {
+   "service": "db",
+   "title": "Збій БД",
+   "down": [
+    {
+     "marker": "db-down-1",
+     "url": "http://127.0.0.1:8080/?lab6=db-down-1",
+     "t": 1796314740.0512743,
+     "status": 500,
+     "visits": null,
+     "error": null,
+     "dur": 0.025,
+     "sdk": [
+      {
+       "name": "db",
+       "status": "exited",
+       "exit_code": 0,
+       "health": "unhealthy"
+      }
+     ],
+     "frames": {
+      "client_req": 3947,
+      "client_resp": 3953,
+      "client_code": "500 INTERNAL SERVER ERROR",
+      "edge_req": 3937,
+      "edge_resp": 3963,
+      "edge_code": "500 INTERNAL SERVER ERROR",
+      "app_req": 3942,
+      "app_resp": 3960,
+      "app_code": "500 INTERNAL SERVER ERROR"
+     }
+    },
+    {
+     "marker": "db-down-2",
+     "url": "http://127.0.0.1:8080/?lab6=db-down-2",
+     "t": 1796314750.1811962,
+     "status": 500,
+     "visits": null,
+     "error": null,
+     "dur": 0.023,
+     "sdk": [
+      {
+       "name": "db",
+       "status": "exited",
+       "exit_code": 0,
+       "health": "unhealthy"
+      }
+     ],
+     "frames": {
+      "client_req": 4029,
+      "client_resp": 4035,
+      "client_code": "500 INTERNAL SERVER ERROR",
+      "edge_req": 4043,
+      "edge_resp": 4055,
+      "edge_code": "500 INTERNAL SERVER ERROR",
+      "app_req": 4048,
+      "app_resp": 4052,
+      "app_code": "500 INTERNAL SERVER ERROR"
+     }
+    },
+    {
+     "marker": "db-down-3",
+     "url": "http://127.0.0.1:8080/?lab6=db-down-3",
+     "t": 1796314760.298479,
+     "status": 500,
+     "visits": null,
+     "error": null,
+     "dur": 0.065,
+     "sdk": [
+      {
+       "name": "db",
+       "status": "exited",
+       "exit_code": 0,
+       "health": "unhealthy"
+      }
+     ],
+     "frames": {
+      "client_req": 4143,
+      "client_resp": 4149,
+      "client_code": "500 INTERNAL SERVER ERROR",
+      "edge_req": 4125,
+      "edge_resp": 4159,
+      "edge_code": "500 INTERNAL SERVER ERROR",
+      "app_req": 4130,
+      "app_resp": 4156,
+      "app_code": "500 INTERNAL SERVER ERROR"
+     }
+    },
+    {
+     "marker": "db-down-4",
+     "url": "http://127.0.0.1:8080/?lab6=db-down-4",
+     "t": 1796314767.9647133,
+     "status": 500,
+     "visits": null,
+     "error": null,
+     "dur": 0.022,
+     "sdk": [
+      {
+       "name": "db",
+       "status": "exited",
+       "exit_code": 0,
+       "health": "unhealthy"
+      }
+     ],
+     "frames": {
+      "client_req": 4232,
+      "client_resp": 4260,
+      "client_code": "500 INTERNAL SERVER ERROR",
+      "edge_req": 4240,
+      "edge_resp": 4252,
+      "edge_code": "500 INTERNAL SERVER ERROR",
+      "app_req": 4245,
+      "app_resp": 4249,
+      "app_code": "500 INTERNAL SERVER ERROR"
+     }
+    },
+    {
+     "marker": "db-down-5",
+     "url": "http://127.0.0.1:8080/?lab6=db-down-5",
+     "t": 1796314778.0664666,
+     "status": 500,
+     "visits": null,
+     "error": null,
+     "dur": 0.026,
+     "sdk": [
+      {
+       "name": "db",
+       "status": "exited",
+       "exit_code": 0,
+       "health": "unhealthy"
+      }
+     ],
+     "frames": {
+      "client_req": 4323,
+      "client_resp": 4351,
+      "client_code": "500 INTERNAL SERVER ERROR",
+      "edge_req": 4332,
+      "edge_resp": 4344,
+      "edge_code": "500 INTERNAL SERVER ERROR",
+      "app_req": 4337,
+      "app_resp": 4341,
+      "app_code": "500 INTERNAL SERVER ERROR"
+     }
+    },
+    {
+     "marker": "db-down-6",
+     "url": "http://127.0.0.1:8080/?lab6=db-down-6",
+     "t": 1796314788.173652,
+     "status": 500,
+     "visits": null,
+     "error": null,
+     "dur": 0.054,
+     "sdk": [
+      {
+       "name": "db",
+       "status": "exited",
+       "exit_code": 0,
+       "health": "unhealthy"
+      }
+     ],
+     "frames": {
+      "client_req": 4411,
+      "client_resp": 4417,
+      "client_code": "500 INTERNAL SERVER ERROR",
+      "edge_req": 4425,
+      "edge_resp": 4437,
+      "edge_code": "500 INTERNAL SERVER ERROR",
+      "app_req": 4430,
+      "app_resp": 4434,
+      "app_code": "500 INTERNAL SERVER ERROR"
+     }
+    }
+   ],
+   "up": [
+    {
+     "marker": "db-up-1",
+     "url": "http://127.0.0.1:8080/?lab6=db-up-1",
+     "t": 1796314788.7208889,
+     "status": 500,
+     "visits": null,
+     "error": null,
+     "dur": 0.011,
+     "frames": {
+      "client_req": 4457,
+      "client_resp": 4459,
+      "client_code": "500 INTERNAL SERVER ERROR",
+      "edge_req": 4472,
+      "edge_resp": 4484,
+      "edge_code": "500 INTERNAL SERVER ERROR",
+      "app_req": 4477,
+      "app_resp": 4481,
+      "app_code": "500 INTERNAL SERVER ERROR"
+     }
+    },
+    {
+     "marker": "db-up-2",
+     "url": "http://127.0.0.1:8080/?lab6=db-up-2",
+     "t": 1796314789.2465498,
+     "status": 200,
+     "visits": 6004,
+     "error": null,
+     "dur": 0.009,
+     "frames": {
+      "client_req": 4553,
+      "client_resp": 4555,
+      "client_code": "200 OK",
+      "edge_req": 4528,
+      "edge_resp": 4540,
+      "edge_code": "200 OK",
+      "app_req": 4533,
+      "app_resp": 4537,
+      "app_code": "200 OK",
+      "db_req": 4547
+     }
+    },
+    {
+     "marker": "db-up-3",
+     "url": "http://127.0.0.1:8080/?lab6=db-up-3",
+     "t": 1796314792.2599058,
+     "status": 200,
+     "visits": 6006,
+     "error": null,
+     "dur": 0.009,
+     "confirmed": true,
+     "frames": {
+      "client_req": 4615,
+      "client_resp": 4617,
+      "client_code": "200 OK",
+      "edge_req": 4593,
+      "edge_resp": 4605,
+      "edge_code": "200 OK",
+      "app_req": 4598,
+      "app_resp": 4602,
+      "app_code": "200 OK",
+      "db_req": 4588
+     }
+    }
+   ],
+   "stop_cmd_at": 1796314736.3374527,
+   "stopped_at": 1796314736.9502237,
+   "start_cmd_at": 1796314788.2278564,
+   "started_at": 1796314788.7207205,
+   "recovered": true,
+   "recovered_at": 1796314792.2689059,
+   "sdk_up": [
+    {
+     "name": "db",
+     "status": "running",
+     "exit_code": 0,
+     "health": "healthy"
+    }
+   ],
+   "end_at": 1796314817.3453765,
+   "manual_frames": {}
+  }
+ ],
+ "ended": 1796314819.9393768
+}
